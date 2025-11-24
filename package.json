@@ -1,0 +1,24 @@
+{
+  "name": "compilador-a3",
+  "version": "1.0.0",
+  "description": "Mini compilador JavaScript com lexer, parser e executor",
+  "main": "compiladorA3.js",
+  "scripts": {
+    "start": "node compiladorA3.js",
+    "repl": "node compiladorA3.js",
+    "run": "node compiladorA3.js"
+  },
+  "keywords": [
+    "compiler",
+    "lexer",
+    "parser",
+    "interpreter"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
+
+
